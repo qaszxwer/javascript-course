@@ -1,0 +1,62 @@
+body {
+  background-color: floralwhite;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header {
+  background-color: lightgray;
+  text-align: center;
+}
+
+main {
+  background-color: yellow;
+  font-size: 20px;
+}
+
+footer {
+  background-color: lightgray;
+}
+
+h1 {
+  text-align: center;
+  font-family: Cursive;
+  color: darkblue;
+}
+
+p {
+  line-height: 1.2;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+figure {
+  margin: 0.5rem;
+  background: #fff;
+  padding: 0.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+figure img {
+  display: block;
+  border-radius: 4px;
+}
+
+figure figcaption {
+  font-size: 0.85rem;
+  padding-top: 0.4rem;
+  text-align: center;
+}
+
+figure.enlarged {
+  transform: scale(1.15);
+}
+
+figure:focus {
+  outline: 3px solid #2980b9;
+}
