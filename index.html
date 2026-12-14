@@ -13,40 +13,45 @@
 
   <header>
     <h1>Springtime in Michigan</h1>
-    <p>Six photos from my walks with Bacon. Hover over or tab to a photo to
-      enlarge it.</p>
+    <p>Click, hover, or tab to a thumbnail to see it in the big view.</p>
   </header>
 
   <main id="main">
-    <div class="flex">
-      <figure>
+    <figure id="big">
+      <img id="theImage" src="images/BaconGallupPark.jpg"
+        alt="Brown Labradoodle sitting next to a statue.">
+      <figcaption id="caption">Bacon at the Gallup Park statue</figcaption>
+    </figure>
+
+    <div class="flex" id="gallery">
+      <figure class="thumb" data-caption="Bacon at the Gallup Park statue">
         <img src="images/BaconGallupPark.jpg"
-          alt="Brown Labradoodle sitting next to a statue." width="200">
+          alt="Brown Labradoodle sitting next to a statue." width="150">
         <figcaption>Bacon at the Gallup Park statue</figcaption>
       </figure>
-      <figure>
+      <figure class="thumb" data-caption="Lake view on the Huron River">
         <img src="images/lake_view.JPG"
-          alt="A view over a lake with trees on the far shore." width="200">
+          alt="A view over a lake with trees on the far shore." width="150">
         <figcaption>Lake view on the Huron River</figcaption>
       </figure>
-      <figure>
+      <figure class="thumb" data-caption="Munising, Lake Superior">
         <img src="images/munising.jpg"
-          alt="Rocks and water along the shore of Lake Superior." width="200">
+          alt="Rocks and water along the shore of Lake Superior." width="150">
         <figcaption>Munising, Lake Superior</figcaption>
       </figure>
-      <figure>
+      <figure class="thumb" data-caption="Huron River cascades">
         <img src="images/huron_river_cascades.JPG"
-          alt="Water cascading over rocks at Argo Park." width="200">
+          alt="Water cascading over rocks at Argo Park." width="150">
         <figcaption>Huron River cascades</figcaption>
       </figure>
-      <figure>
+      <figure class="thumb" data-caption="Mist over the Huron River">
         <img src="images/mist_over_huron_river.JPG"
-          alt="Mist rising over a calm stretch of the Huron River." width="200">
+          alt="Mist rising over a calm stretch of the Huron River." width="150">
         <figcaption>Mist over the Huron River</figcaption>
       </figure>
-      <figure>
+      <figure class="thumb" data-caption="Reflected tree in a quiet pond">
         <img src="images/reflected_tree.JPG"
-          alt="A tree reflected in the still water of a pond." width="200">
+          alt="A tree reflected in the still water of a pond." width="150">
         <figcaption>Reflected tree in a quiet pond</figcaption>
       </figure>
     </div>
